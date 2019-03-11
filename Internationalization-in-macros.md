@@ -13,3 +13,9 @@ except AttributeError:
 
 The function can be named differently but it should have at least two arguments for `pyside-lupdate` to work. `context` must be the name of the macro.
 
+Let's explain the steps with macro `DxfToSketch` as example.
+- Use `tr()` for each of the macro string, e.g. `tr('DxfToSketch', 'Install now?')`
+- Make a symbolink link or a copy of the macro. For example `ln -s Conversion/DxfToSketchLayers.FCMacro Conversion/DxfToSketchLayers.py`.
+- `pyside-lupdate DxfToSketchLayers.py -ts DxfToSketchLayers.ts`
+- Edit `DxfToSketchLayers.ts` with Qt's Linguist.
+
