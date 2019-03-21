@@ -17,4 +17,4 @@ Let's explain the steps with macro `DxfToSketch` as example.
 - Make a symbolink link or a copy of the macro. For example `ln -s Conversion/DxfToSketchLayers.FCMacro Conversion/DxfToSketchLayers.py`.
 - `pyside-lupdate DxfToSketchLayers.py -ts DxfToSketchLayers.ts`
 - Edit `DxfToSketchLayers.ts` with Qt's Linguist.
-
+- Create`DxfToSketchLayers.qm` with menu `File/Release` in Qt Linguist.
