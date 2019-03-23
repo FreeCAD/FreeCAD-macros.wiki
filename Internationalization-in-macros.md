@@ -18,3 +18,6 @@ Let's explain the steps with macro `DxfToSketch` as example.
 - `pyside-lupdate DxfToSketchLayers.py -ts DxfToSketchLayers.ts`
 - Edit `DxfToSketchLayers.ts` with Qt's Linguist.
 - Create`DxfToSketchLayers.qm` with menu `File/Release` in Qt Linguist.
+
+UNFINISHED, HELP REQUIRED!
+
