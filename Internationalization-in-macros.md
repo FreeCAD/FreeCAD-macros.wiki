@@ -14,7 +14,7 @@ def tr(context, text):
 
 For Qt5 add the Python function
 ```Python
-from PySide import QtWidgets
+from PySide2 import QtWidgets
 
 def tr(context, text):
     return QtWidgets.QApplication.translate(context, text, None)
