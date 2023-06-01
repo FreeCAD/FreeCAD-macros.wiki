@@ -7,3 +7,5 @@ Some tips for writing macros in FreeCAD.
 [Use the task dialog](https://github.com/FreeCAD/FreeCAD-macros/wiki/Use-the-task-dialog)
 
 [Creating a parametric object that survives restart](https://github.com/FreeCAD/FreeCAD-macros/wiki/Creating-a-parametric-object-that-survives-restart)
+
+[Debugging macros using pdb](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-using-pdb)
