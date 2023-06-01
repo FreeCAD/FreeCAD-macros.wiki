@@ -9,3 +9,5 @@ Some tips for writing macros in FreeCAD.
 [Creating a parametric object that survives restart](https://github.com/FreeCAD/FreeCAD-macros/wiki/Creating-a-parametric-object-that-survives-restart)
 
 [Debugging macros using pdb](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-using-pdb)
+
+[Debugging macros with PyDev in Eclipse](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-with-PyDev-in-Eclipse)
