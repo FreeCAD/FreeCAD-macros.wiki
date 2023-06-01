@@ -13,7 +13,7 @@ Three tips.
 2) Command:"`unt [lineno]`". Use it without "[ ]" e.g. `unt 35` = execute all lines until line number 35. `unt [35]` simply gives an error.
 3) If you have reached at least one "`pdb.set_trace()`" or similar command: At the end of program running be sure that you are out of pdb BEFORE exiting FreeCAD. Always use the pdb command "`q`" or "`quit`" before exiting from FreeCAD. If you disobey this rule you will be punished with a black FreeCAD GUI or frozen FreeCAD or even frozen operating system!
 
-There is a [very useful post](https://forum.freecadweb.org/viewtopic.php?f=10&t=35383&p=298485&hilit=debugging#p298485) about pdb debugger by @ediloren.
+There is a [very useful post](https://forum.freecadweb.org/viewtopic.php?f=10&t=35383&p=298485#p298485) about pdb debugger by @ediloren.
 The help is well written and you find it at: https://docs.python.org/3/library/pdb.html.
 
 [Original post](https://forum.freecad.org/viewtopic.php?p=630604#p630604) from user manos on FreeCAD's forum.
