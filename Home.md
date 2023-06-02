@@ -10,6 +10,6 @@ Some tips for writing macros in FreeCAD.
 
 [Debugging macros using pdb](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-using-pdb)
 
-[Debugging macros in Visual Studio Code](Debugging-macros-in-Visual-Studio-Code.md)
+[Debugging macros in Visual Studio Code](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-in-Visual-Studio-Code)
 
 [Debugging macros with PyDev in Eclipse](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-with-PyDev-in-Eclipse)
