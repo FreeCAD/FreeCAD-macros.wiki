@@ -17,3 +17,7 @@ Some tips for writing macros in FreeCAD.
 [Debugging macros with PyDev in Eclipse](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-with-PyDev-in-Eclipse)
 
 [Debugging macros with Vimspector in Neovim](https://github.com/FreeCAD/FreeCAD-macros/wiki/Debugging-macros-with-Vimspector-in-Neovim)
+
+[Create widgets linked to a property of a `DocumentObject`](https://github.com/FreeCAD/FreeCAD-macros/wiki/Create-widgets-linked-to-a-property-of-a-DocumentObject)
+
+
